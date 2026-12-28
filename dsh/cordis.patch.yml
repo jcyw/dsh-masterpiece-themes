@@ -1,0 +1,4 @@
+- insert:
+    - id: masterpiece-themes
+      name: '@local/antigravity-masterpiece-themes-dsh'
+      config: {}

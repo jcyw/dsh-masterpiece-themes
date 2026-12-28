@@ -1,0 +1,8 @@
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+
+# Original image references are local-only.
+/sources/
