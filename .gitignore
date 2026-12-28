@@ -4,5 +4,5 @@ Thumbs.db
 *.log
 __pycache__/
 
-# Original image references are local-only.
+# Original image references stay local; selected, compressed previews live in docs/previews/.
 /sources/
