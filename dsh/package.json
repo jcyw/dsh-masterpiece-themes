@@ -8,10 +8,11 @@
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
+    "./assets/*": "./assets/*",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
-  "files": ["index.js", "client.js", "themes.js", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
+  "files": ["index.js", "client.js", "assets", "cordis.patch.yml", "locale/*.json", "docs", "icon.svg"],
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
     "client": {

@@ -11,7 +11,7 @@
 
 <br/>
 
-![DSH Masterpiece Themes preview](docs/previews/overview.svg)
+![DSH Masterpiece Themes preview](docs/previews/overview.webp)
 
 </div>
 
@@ -20,11 +20,13 @@
 ## Highlights
 
 - **11 artwork-inspired dark themes** based on classic paintings and nightscapes.
+- **Full-bleed painting wallpaper**: the selected artwork is painted behind the whole window with a translucent frame, sidebar and panels — like the original Antigravity plugin. A blank session (Home) shows the bright painting; an ongoing conversation shows the pre-dimmed `chat` veil for comfortable reading.
+- **Dedicated ambient effect**: theme 01 also layers the original drifting almond-petal SVG (hidden under `prefers-reduced-motion`).
 - **Client Theme integration** registers the palettes with DSH's public Client Theme service for the theme selector.
-- **Fourteen DSH theme tokens** mapped per palette; the themes declare a dark color scheme.
-- **Clean lifecycle**: registered themes are removed when the plugin is disposed.
+- **DSH theme tokens** mapped per palette (base, layers, cards, composer, bubbles, code blocks, menus, states); the themes declare a dark color scheme.
+- **Clean lifecycle**: registered themes, styles, wallpaper layers and the picker row are removed when the plugin is disposed.
 
-This is a focused theme port, not a full feature-for-feature Antigravity port. Wallpapers, animated carousels, decorative effects, and extended syntax palettes are not included because DSH does not expose matching native extension points in the supported API.
+Animated carousels and extended syntax palettes are not included. Selecting Light, Dark, or System in the stock Appearance row opts out and hides the wallpaper until a masterpiece theme is picked again.
 
 ## Themes
 
@@ -42,13 +44,13 @@ This is a focused theme port, not a full feature-for-feature Antigravity port. W
 | 10 | **Observatory Star Trails · 穹顶星轨** | Observatory nightscape | `#090F1A` · `#7CB4F0` · `#F0C684` |
 | 11 | **Polar Aurora Glacier · 极光冰原** | Arctic aurora and glacier | `#0A0D18` · `#64D4A0` · `#7CD4F5` |
 
-## Palette gallery
+## Wallpaper & palette gallery
 
-![All eleven DSH theme palettes](docs/previews/palettes.svg)
+![All eleven DSH theme wallpapers and palettes](docs/previews/palettes.webp)
 
 ## Install
 
-Add this repository's [`dsh/`](dsh/) directory using DSH's **Plugins → Add plugin** flow, then enable the **masterpiece-themes** plugin row. After the Web UI reloads, the registered palettes are intended to appear in DSH's theme selector; actual UI behavior has not yet been independently verified.
+Add this repository's [`dsh/`](dsh/) directory using DSH's **Plugins → Add plugin** flow, then enable the **masterpiece-themes** plugin row. After the Web UI reloads, the plugin registers the palettes with DSH's Client Theme service, applies the last chosen palette (or **01 Midnight Almond Blossom** on first run) and remembers it across restarts, paints its artwork as the window wallpaper, and adds a **Masterpiece themes** picker row to **Settings → General** with each painting's thumbnail for switching between the eleven themes. Selecting Light, Dark, or System in the stock Appearance row opts out of the custom palette (and wallpaper) until you pick one again.
 
 See the [plugin details](dsh/docs/DETAIL.md) for scope and compatibility notes.
 
@@ -63,7 +65,6 @@ Run from `dsh/`:
 ```sh
 node --check index.js
 node --check client.js
-node --check themes.js
 ```
 
 ## License

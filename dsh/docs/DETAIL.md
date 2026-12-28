@@ -1,1 +1,1 @@
-![Eleven artwork-inspired DSH themes](preview.svg)
+![Eleven artwork-inspired DSH themes](preview.webp)

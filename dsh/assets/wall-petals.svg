@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <radialGradient id="petalIvory" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFDF7" stop-opacity="0.96"/>
+      <stop offset="60%" stop-color="#F2E9D8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#BDD5CE" stop-opacity="0.45"/>
+    </radialGradient>
+    <radialGradient id="petalBlush" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFF6F7" stop-opacity="0.94"/>
+      <stop offset="62%" stop-color="#F2D4DA" stop-opacity="0.80"/>
+      <stop offset="100%" stop-color="#C9B2BA" stop-opacity="0.42"/>
+    </radialGradient>
+    <radialGradient id="petalGold" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFF9EB" stop-opacity="0.94"/>
+      <stop offset="65%" stop-color="#EEDAB7" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#B8CBC4" stop-opacity="0.40"/>
+    </radialGradient>
+    <path id="almondPetalA" d="M 0,-18 C 9,-16 14,-5 10,7 C 7,14 2,16 0,13 C -2,16 -7,14 -10,7 C -14,-5 -9,-16 0,-18 Z"/>
+    <path id="almondPetalB" d="M 0,-15 C 8,-12 12,-2 8,8 C 4,14 -3,14 -8,8 C -12,-1 -8,-12 0,-15 Z"/>
+    <style>
+      .petal-wrap {
+        transform-box: fill-box;
+        transform-origin: center;
+      }
+      @keyframes driftA {
+        0%   { transform: translate3d(0px, -70px, 0) rotate(0deg); opacity: 0; }
+        10%  { opacity: 0.28; }
+        50%  { transform: translate3d(28px, 480px, 0) rotate(130deg); opacity: 0.22; }
+        88%  { opacity: 0.15; }
+        100% { transform: translate3d(-16px, 1070px, 0) rotate(255deg); opacity: 0; }
+      }
+      @keyframes driftB {
+        0%   { transform: translate3d(0px, -80px, 0) rotate(20deg); opacity: 0; }
+        12%  { opacity: 0.24; }
+        52%  { transform: translate3d(-32px, 500px, 0) rotate(-115deg); opacity: 0.20; }
+        86%  { opacity: 0.14; }
+        100% { transform: translate3d(18px, 1080px, 0) rotate(-240deg); opacity: 0; }
+      }
+      @keyframes driftC {
+        0%   { transform: translate3d(0px, -60px, 0) rotate(-15deg); opacity: 0; }
+        15%  { opacity: 0.22; }
+        55%  { transform: translate3d(20px, 520px, 0) rotate(95deg); opacity: 0.18; }
+        90%  { opacity: 0.12; }
+        100% { transform: translate3d(-22px, 1060px, 0) rotate(210deg); opacity: 0; }
+      }
+      .p1 { animation: driftA 25s linear infinite; animation-delay: -3s; }
+      .p2 { animation: driftB 30s linear infinite; animation-delay: -11s; }
+      .p3 { animation: driftC 23s linear infinite; animation-delay: -17s; }
+      .p4 { animation: driftB 27s linear infinite; animation-delay: -19s; }
+      .p5 { animation: driftC 33s linear infinite; animation-delay: -13s; }
+      .p6 { animation: driftA 28s linear infinite; animation-delay: -22s; }
+      @media (prefers-reduced-motion: reduce) {
+        .petal-wrap { animation: none !important; opacity: 0.16; }
+      }
+    </style>
+  </defs>
+
+  <g transform="translate(48, 0)">
+    <g class="petal-wrap p1">
+      <use href="#almondPetalA" fill="url(#petalIvory)" transform="scale(1.15)"/>
+    </g>
+  </g>
+  <g transform="translate(106, 0)">
+    <g class="petal-wrap p2">
+      <use href="#almondPetalB" fill="url(#petalBlush)" transform="scale(0.95)"/>
+    </g>
+  </g>
+  <g transform="translate(74, 0)">
+    <g class="petal-wrap p3">
+      <use href="#almondPetalA" fill="url(#petalGold)" transform="scale(0.85)"/>
+    </g>
+  </g>
+
+  <g transform="translate(1148, 0)">
+    <g class="petal-wrap p4">
+      <use href="#almondPetalA" fill="url(#petalIvory)" transform="scale(1.10)"/>
+    </g>
+  </g>
+  <g transform="translate(1090, 0)">
+    <g class="petal-wrap p5">
+      <use href="#almondPetalB" fill="url(#petalBlush)" transform="scale(0.96)"/>
+    </g>
+  </g>
+  <g transform="translate(1122, 0)">
+    <g class="petal-wrap p6">
+      <use href="#almondPetalA" fill="url(#petalGold)" transform="scale(0.82)"/>
+    </g>
+  </g>
+</svg>
